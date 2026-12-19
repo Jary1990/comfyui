@@ -1,0 +1,31 @@
+# === ComfyUI 官方与插件注册表 ===
+DOMAIN-SUFFIX,comfy.org
+DOMAIN-SUFFIX,comfyregistry.org
+
+# === Hugging Face 国内镜像（HF-Mirror 及常用 CDN）===
+DOMAIN-SUFFIX,hf-mirror.com
+DOMAIN-SUFFIX,hf-cdn.sufy.com
+
+# === ModelScope 魔搭社区（含模型下载域名）===
+DOMAIN-SUFFIX,modelscope.cn
+DOMAIN-SUFFIX,modelscope.ai
+DOMAIN-KEYWORD,modelscope
+
+# === 其他国内常用模型站与开源镜像 ===
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,liblib.cloud
+DOMAIN-SUFFIX,wisemodel.cn
+DOMAIN-SUFFIX,openi.pcl.ac.cn
+DOMAIN-SUFFIX,modelers.cn
+DOMAIN-SUFFIX,aifasthub.com
+
+# === Python / PyTorch 国内依赖镜像（ComfyUI 装节点用）===
+DOMAIN,pypi.tuna.tsinghua.edu.cn
+DOMAIN,mirrors.aliyun.com
+DOMAIN,pypi.mirrors.ustc.edu.cn
+DOMAIN,mirrors.cloud.tencent.com
+
+# === 以下为海外原站（国内通常无法直连，仅在你确认能直连时再删掉行首的 #）===
+# DOMAIN-SUFFIX,huggingface.co
+# DOMAIN-SUFFIX,hf.co
+# DOMAIN-SUFFIX,xethub.hf.co
